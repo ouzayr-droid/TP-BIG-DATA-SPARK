@@ -1,0 +1,593 @@
+product_id,product_name,family,category,unit_price_eur,updated_at,extracted_at
+P00007,Contacteur DIS-8271,Distribution électrique,Contacteur,54.76,2025-10-01,2026-02-01T02:59:00
+P00073,Bloc secours ECL-1310,Éclairage,Bloc secours,91.81,2025-12-01,2026-02-01T02:49:00
+P00346,Interphone SEC-2571,Sécurité,Interphone,136.79,2025-10-01,2026-02-01T02:24:00
+P00293,Luminaire LED ECL-716,Éclairage,Luminaire LED,19.50,2025-12-16,2026-02-01T02:58:00
+P00143,Contrôle d'accès SEC-4320,Sécurité,Contrôle d'accès,79.67,2025-12-04,2026-02-01T02:07:00
+P00415,Automate AUT-2425,Automatisme,Automate,127.20,2025-10-01,2026-02-01T02:25:00
+P00172,Contrôle d'accès SEC-738,Sécurité,Contrôle d'accès,37.27,2025-10-01,2026-02-01T02:40:00
+P00309,Caméra SEC-7310,Sécurité,Caméra,39.25,2025-10-01,2026-02-01T02:39:00
+P00053,Projecteur ECL-3559,Éclairage,Projecteur,26.88,2025-10-01,2026-02-01T02:40:00
+P00362,Prise connectée DOM-1940,Domotique,Prise connectée,49.25,2025-10-01,2026-02-01T02:31:00
+P00332,Chemin de câbles CAB-5401,Câblage,Chemin de câbles,520.18,2025-10-01,2026-02-01T02:22:00
+P00250,Projecteur ECL-4457,Éclairage,Projecteur,316.63,2025-10-01,2026-02-01T02:52:00
+P00421,Prise connectée DOM-3453,Domotique,Prise connectée,140.69,2025-10-01,2026-02-01T02:58:00
+P00374,Disjoncteur DIS-1578,Distribution électrique,Disjoncteur,34.40,2025-10-01,2026-02-01T02:19:00
+P00014,Bloc secours ECL-3928,Éclairage,Bloc secours,39.00,2025-10-01,2026-02-01T02:28:00
+P00057,Alarme SEC-4161,Sécurité,Alarme,49.14,2025-10-01,2026-02-01T02:16:00
+P00295,Projecteur ECL-1212,Éclairage,Projecteur,647.45,2025-10-01,2026-02-01T02:53:00
+P00017,Variateur AUT-4011,Automatisme,Variateur,16.85,2026-01-31,2026-02-01T02:28:00
+P00163,Relais AUT-2071,Automatisme,Relais,120.99,2025-10-01,2026-02-01T02:41:00
+P00112,Connecteur CAB-6941,Câblage,Connecteur,34.91,2026-01-04,2026-02-01T02:15:00
+P00349,Passerelle DOM-3691,Domotique,Passerelle,443.34,2025-10-01,2026-02-01T02:12:00
+P00161,Bloc secours ECL-9304,Éclairage,Bloc secours,75.64,2025-10-01,2026-02-01T02:13:00
+P00417,Alarme SEC-5488,SÉCURITÉ,Alarme,74.03,2025-10-01,2026-02-01T02:47:00
+P00096,Prise connectée DOM-7483,Domotique,Prise connectée,61.67,2025-10-01,2026-02-01T02:56:00
+P00476,Détecteur ECL-457,Éclairage,Détecteur,180.32,2025-10-01,2026-02-01T02:53:00
+P00162,Interrupteur différentiel DIS-1108,Distribution électrique,Interrupteur différentiel,482.26,2025-10-01,2026-02-01T02:05:00
+P00382,Contacteur DIS-6270,Distribution électrique,Contacteur,33.76,2025-10-01,2026-02-01T02:48:00
+P00033,Variateur AUT-1736,Automatisme,Variateur,50.53,2025-10-01,2026-02-01T02:45:00
+P00287,Passerelle DOM-8841,Domotique,Passerelle,70.90,2025-10-01,2026-02-01T02:03:00
+P00158,Goulotte CAB-559,Câblage,Goulotte,97.55,2025-10-01,2026-02-01T02:09:00
+P00169,Passerelle DOM-3451,Domotique,Passerelle,198.71,2025-10-01,2026-02-01T02:40:00
+P00404,Volet DOM-5393,Domotique,Volet,60.25,2025-10-01,2026-02-01T02:45:00
+P00231,Câble CAB-1925,Câblage,Câble,55.35,2025-12-13,2026-02-01T02:28:00
+P00217,Luminaire LED ECL-3656,Éclairage,Luminaire LED,12.18,2025-10-01,2026-02-01T02:19:00
+P00478,Connecteur CAB-8874,Câblage,Connecteur,52.29,2025-10-01,2026-02-01T02:04:00
+P00456,Câble CAB-6538,Câblage,Câble,49.27,2025-10-01,2026-02-01T02:18:00
+P00020,Bloc secours ECL-4382,Éclairage,Bloc secours,117.07,2025-10-01,2026-02-01T02:12:00
+P00457,Goulotte CAB-3810,Câblage,Goulotte,76.13,2025-11-20,2026-02-01T02:57:00
+P00239,Variateur AUT-2599,Automatisme,Variateur,327.33,2025-10-01,2026-02-01T02:26:00
+P00372,Capteur AUT-6243,Automatisme,Capteur,9.71,2025-10-01,2026-02-01T02:41:00
+P00437,Tableau DIS-8385,Distribution électrique,Tableau,85.78,2025-10-01,2026-02-01T02:43:00
+P00080,Goulotte CAB-2918,Câblage,Goulotte,170.60,2025-10-01,2026-02-01T02:36:00
+P00446,Tableau DIS-3284,Distribution électrique,Tableau,865.20,2025-12-02,2026-02-01T02:10:00
+P00439,Alarme SEC-5363,Sécurité,Alarme,34.29,2025-10-01,2026-02-01T02:21:00
+P00180,Connecteur CAB-3830,Câblage,Connecteur,177.73,2025-12-19,2026-02-01T02:40:00
+P00200,Automate AUT-6046,Automatisme,Automate,21.89,2025-10-01,2026-02-01T02:45:00
+P00464,Passerelle DOM-1462,Domotique,Passerelle,5.69,2025-10-01,2026-02-01T02:03:00
+P00423,Relais AUT-4671,Automatisme,Relais,569.58,2025-10-01,2026-02-01T02:40:00
+P00287,Passerelle DOM-8841,Domotique,Passerelle,73.20,2025-12-07,2026-02-01T02:58:00
+P00226,Interrupteur différentiel DIS-4986,Distribution électrique,Interrupteur différentiel,148.30,2025-10-01,2026-02-01T02:56:00
+P00258,Goulotte CAB-8755,Câblage,Goulotte,72.25,2025-10-01,2026-02-01T02:13:00
+P00434,Interrupteur différentiel DIS-8766,Distribution électrique,Interrupteur différentiel,50.04,2025-10-01,2026-02-01T02:03:00
+P00218,Capteur AUT-4004,Automatisme,Capteur,38.72,2025-10-01,2026-02-01T02:34:00
+P00408,Luminaire LED ECL-4551,Éclairage,Luminaire LED,168.64,2025-10-01,2026-02-01T02:47:00
+P00105,Goulotte CAB-6304,Câblage,Goulotte,26.73,2025-10-01,2026-02-01T02:42:00
+P00371,Automate AUT-209,Automatisme,Automate,25.71,2025-10-01,2026-02-01T02:20:00
+P00060,Volet DOM-1637,Domotique,Volet,45.88,2025-10-01,2026-02-01T02:40:00
+P00339,Alarme SEC-8202,Sécurité,Alarme,59.41,2025-10-01,2026-02-01T02:46:00
+P00184,Interphone SEC-347,Sécurité,Interphone,10.77,2025-10-01,2026-02-01T02:33:00
+P00402,Bloc secours ECL-3971,Éclairage,Bloc secours,60.40,2025-10-01,2026-02-01T02:45:00
+P00164,Détecteur ECL-1779,Éclairage,Détecteur,84.95,2025-10-01,2026-02-01T02:42:00
+P00420,Bloc secours ECL-9074,Éclairage,Bloc secours,37.89,2025-10-01,2026-02-01T02:36:00
+P00171,Câble CAB-8240,Câblage,Câble,56.49,2025-10-01,2026-02-01T02:45:00
+P00405,Variateur AUT-1187,Automatisme,Variateur,55.18,2025-10-01,2026-02-01T02:12:00
+P00280,Détecteur ECL-1108,Éclairage,Détecteur,122.46,2025-10-01,2026-02-01T02:14:00
+P00236,Thermostat DOM-3009,Domotique,Thermostat,18.56,2025-10-01,2026-02-01T02:57:00
+P00468,Variateur AUT-5695,Automatisme,Variateur,5.60,2025-10-01,2026-02-01T02:05:00
+P00031,Variateur AUT-1547,Automatisme,Variateur,53.40,2025-10-01,2026-02-01T02:10:00
+P00384,Contrôle d'accès SEC-8361,Sécurité,Contrôle d'accès,70.99,2025-10-01,2026-02-01T02:45:00
+P00244,Caméra SEC-4106,Sécurité,Caméra,74.62,2025-10-01,2026-02-01T02:55:00
+P00002,Connecteur CAB-5370,Câblage,Connecteur,280.38,2025-10-01,2026-02-01T02:27:00
+P00141,Relais AUT-6947,Automatisme,Relais,103.07,2025-10-01,2026-02-01T02:29:00
+P00454,Chemin de câbles CAB-1999,Câblage,Chemin de câbles,204.61,2025-12-14,2026-02-01T02:49:00
+P00473,Bloc secours ECL-8893,Éclairage,Bloc secours,108.14,2025-10-01,2026-02-01T02:46:00
+P00195,Prise connectée DOM-8589,Domotique,Prise connectée,95.20,2025-10-01,2026-02-01T02:36:00
+P00290,Bloc secours ECL-6926,Éclairage,Bloc secours,39.14,2025-10-01,2026-02-01T02:23:00
+P00458,Câble CAB-4179,Câblage,Câble,52.63,2025-10-01,2026-02-01T02:31:00
+P00154,Thermostat DOM-1102,Domotique,Thermostat,34.82,2025-11-19,2026-02-01T02:31:00
+P00219,Automate AUT-3971,Automatisme,Automate,50.57,2026-01-14,2026-02-01T02:00:00
+P00452,Capteur AUT-6071,Automatisme,Capteur,31.34,2025-10-01,2026-02-01T02:43:00
+P00492,Thermostat DOM-542,Domotique,Thermostat,156.62,2025-10-01,2026-02-01T02:57:00
+P00416,Interrupteur différentiel DIS-7945,Distribution électrique,Interrupteur différentiel,180.43,2025-10-01,2026-02-01T02:16:00
+P00253,Goulotte CAB-917,Câblage,Goulotte,120.66,2025-10-01,2026-02-01T02:23:00
+P00196,Disjoncteur DIS-690,Distribution électrique,Disjoncteur,10.57,2025-10-01,2026-02-01T02:42:00
+P00076,Capteur AUT-3462,Automatisme,Capteur,64.16,2025-10-01,2026-02-01T02:24:00
+P00016,Contacteur DIS-580,Distribution électrique,Contacteur,306.30,2025-10-01,2026-02-01T02:41:00
+P00197,Disjoncteur DIS-1082,distribution électrique,Disjoncteur,121.25,2025-10-01,2026-02-01T02:38:00
+P00477,Relais AUT-518,Automatisme,Relais,297.39,2025-10-01,2026-02-01T02:22:00
+P00051,Bloc secours ECL-8498,Éclairage,Bloc secours,90.94,2025-10-01,2026-02-01T02:37:00
+P00437,Tableau DIS-8385,Distribution électrique,Tableau,94.63,2026-01-29,2026-02-01T02:47:00
+P00168,Thermostat DOM-9451,Domotique,Thermostat,74.42,2026-01-23,2026-02-01T02:31:00
+P00274,Projecteur ECL-832,Éclairage,Projecteur,139.82,2025-12-15,2026-02-01T02:18:00
+P00215,Chemin de câbles CAB-7669,Câblage,Chemin de câbles,161.02,2025-10-01,2026-02-01T02:52:00
+P00146,Chemin de câbles CAB-9801,Câblage,Chemin de câbles,83.95,2025-12-18,2026-02-01T02:24:00
+P00268,Disjoncteur DIS-6328,Distribution électrique,Disjoncteur,25.96,2025-10-01,2026-02-01T02:23:00
+P00232,Volet DOM-959,Domotique,Volet,40.40,2025-10-01,2026-02-01T02:28:00
+P00128,Passerelle DOM-3877,Domotique,Passerelle,88.76,2025-10-01,2026-02-01T02:45:00
+P00126,Câble CAB-8842,Câblage,Câble,30.53,2026-01-01,2026-02-01T02:52:00
+P00027,Prise connectée DOM-241,Domotique,Prise connectée,177.66,2025-10-01,2026-02-01T02:06:00
+P00487,Capteur AUT-4707,Automatisme,Capteur,55.56,2025-10-01,2026-02-01T02:54:00
+P00124,Projecteur ECL-3812,Éclairage,Projecteur,79.24,2025-10-01,2026-02-01T02:06:00
+P00360,Variateur AUT-4684,Automatisme,Variateur,102.75,2026-01-19,2026-02-01T02:48:00
+P00358,Interrupteur différentiel DIS-1993,Distribution électrique,Interrupteur différentiel,28.19,2025-10-01,2026-02-01T02:30:00
+P00228,Prise connectée DOM-9081,Domotique,Prise connectée,227.17,2025-12-13,2026-02-01T02:23:00
+P00318,Bloc secours ECL-328,Éclairage,Bloc secours,118.77,2025-10-01,2026-02-01T02:37:00
+P00042,Goulotte CAB-5875,Câblage,Goulotte,49.22,2025-10-01,2026-02-01T02:44:00
+P00345,Capteur AUT-8655,AUTOMATISME,Capteur,91.74,2025-10-01,2026-02-01T02:54:00
+P00292,Tableau DIS-3981,Sécurité,Caméra,19.22,2025-11-08,2026-02-01T02:20:00
+P00445,Détecteur ECL-3868,Éclairage,Détecteur,192.07,2025-10-01,2026-02-01T02:02:00
+P00191,Chemin de câbles CAB-8795,Câblage,Chemin de câbles,85.70,2025-10-01,2026-02-01T02:38:00
+P00238,Variateur AUT-8073,Automatisme,Variateur,56.81,2025-10-01,2026-02-01T02:07:00
+P00095,Disjoncteur DIS-425,Distribution électrique,Disjoncteur,41.36,2025-12-10,2026-02-01T02:03:00
+P00436,Contrôle d'accès SEC-323,Sécurité,Contrôle d'accès,170.52,2025-10-01,2026-02-01T02:51:00
+P00148,Tableau DIS-7161,Distribution électrique,Tableau,24.63,2025-10-01,2026-02-01T02:47:00
+P00085,Chemin de câbles CAB-2750,Câblage,Chemin de câbles,31.27,2025-12-08,2026-02-01T02:29:00
+P00001,Chemin de câbles CAB-6918,Câblage,Chemin de câbles,124.36,2025-10-01,2026-02-01T02:53:00
+P00385,Disjoncteur DIS-6843,Distribution électrique,Disjoncteur,19.60,2025-10-01,2026-02-01T02:25:00
+P00099,Relais AUT-8243,Automatisme,Relais,45.15,2025-10-01,2026-02-01T02:44:00
+P00460,Projecteur ECL-721,Éclairage,Projecteur,44.73,2025-10-01,2026-02-01T02:48:00
+P00330,Câble CAB-1895,Câblage,Câble,152.61,2025-10-01,2026-02-01T02:54:00
+P00295,Projecteur ECL-1212,Éclairage,Projecteur,617.79,2026-01-14,2026-02-01T02:36:00
+P00089,Chemin de câbles CAB-1930,Câblage,Chemin de câbles,81.56,2025-10-01,2026-02-01T02:55:00
+P00335,Automate AUT-1559,Automatisme,Automate,9.60,2025-10-01,2026-02-01T02:05:00
+P00026,Bloc secours ECL-4907,Éclairage,Bloc secours,47.55,2025-10-01,2026-02-01T02:47:00
+P00369,Thermostat DOM-8025,Domotique,Thermostat,46.11,2025-11-20,2026-02-01T02:57:00
+P00410,Caméra SEC-6866,Sécurité,Caméra,192.21,2025-11-15,2026-02-01T02:13:00
+P00428,Câble CAB-5852,Câblage,Câble,31.20,2025-10-01,2026-02-01T02:05:00
+P00304,Relais AUT-2270,Automatisme,Relais,506.74,2025-10-01,2026-02-01T02:59:00
+P00410,Caméra SEC-6866,Sécurité,Caméra,201.64,2025-10-01,2026-02-01T02:36:00
+P00435,Caméra SEC-2757,Sécurité,Caméra,228.94,2025-10-01,2026-02-01T02:30:00
+P00042,Goulotte CAB-5875,Câblage,Goulotte,43.62,2026-01-09,2026-02-01T02:23:00
+P00126,Câble CAB-8842,Câblage,Câble,-34.69,2025-10-02,2026-02-01T02:24:00
+P00131,Alarme SEC-5684, Sécurité ,Alarme,10.29,2025-10-01,2026-02-01T02:30:00
+P00433,Variateur AUT-2436,Automatisme,Variateur,173.42,2025-10-01,2026-02-01T02:24:00
+P00409,Connecteur CAB-4928,Câblage,Connecteur,281.38,2025-10-01,2026-02-01T02:08:00
+P00112,Connecteur CAB-6941,Câblage,Connecteur,31.26,2025-10-01,2026-02-01T02:52:00
+P00101,Disjoncteur DIS-2795,Distribution électrique,Disjoncteur,100.33,2025-10-01,2026-02-01T02:28:00
+P00037,Volet DOM-2716,Domotique,Volet,43.57,2025-10-01,2026-02-01T02:14:00
+P00183,Interphone SEC-2914,Sécurité,Interphone,101.96,2025-10-01,2026-02-01T02:25:00
+P00337,Interphone SEC-6609,Sécurité,Interphone,19.33,2025-10-01,2026-02-01T02:12:00
+P00319,Connecteur CAB-3183,Câblage,Connecteur,33.07,2025-10-01,2026-02-01T02:08:00
+P00292,Tableau DIS-3981,Distribution électrique,Tableau,17.30,2025-10-01,2026-02-01T02:54:00
+P00276,Thermostat DOM-1577,Domotique,Thermostat,33.28,2025-10-01,2026-02-01T02:53:00
+P00199,Relais AUT-6062,Automatisme,Relais,50.93,2025-10-01,2026-02-01T02:36:00
+P00032,Thermostat DOM-9230,Domotique,Thermostat,"205,16",2025-10-01,2026-02-01T02:20:00
+P00176,Prise connectée DOM-4561,Domotique,Prise connectée,136.81,2025-10-01,2026-02-01T02:38:00
+P00103,Thermostat DOM-1214,Domotique,Thermostat,26.09,2025-10-01,2026-02-01T02:41:00
+P00145,Capteur AUT-9096,Automatisme,Capteur,54.21,2025-10-01,2026-02-01T02:56:00
+P00326,Relais AUT-5320,Automatisme,Relais,155.18,2025-10-01,2026-02-01T02:23:00
+P00284,Variateur AUT-358,Automatisme,Variateur,62.97,2025-10-01,2026-02-01T02:17:00
+P00243,Volet DOM-9889,Domotique,Volet,215.21,2025-10-01,2026-02-01T02:38:00
+P00265,Automate AUT-2659,Automatisme,Automate,8.33,2025-12-03,2026-02-01T02:42:00
+P00407,Caméra SEC-8892,Sécurité,Caméra,69.43,2025-12-14,2026-02-01T02:22:00
+P00087,Automate AUT-6629,Automatisme,Automate,91.57,2025-10-01,2026-02-01T02:37:00
+P00285,Luminaire LED ECL-4967,Éclairage,Luminaire LED,18.66,2025-10-01,2026-02-01T02:31:00
+P00380,Relais AUT-3864,Automatisme,Relais,830.08,2025-12-21,2026-02-01T02:51:00
+P00144,Disjoncteur DIS-7864,Distribution électrique,Disjoncteur,87.69,2025-10-01,2026-02-01T02:49:00
+P00459,Interphone SEC-3888,Sécurité,Interphone,85.71,2025-10-01,2026-02-01T02:12:00
+P00021,Alarme SEC-5032,Sécurité,Alarme,787.82,2025-10-01,2026-02-01T02:44:00
+P00241,Volet DOM-6009,Domotique,Volet,24.66,2025-10-01,2026-02-01T02:40:00
+P00396,Capteur AUT-3008,Automatisme,Capteur,65.65,2025-11-30,2026-02-01T02:16:00
+P00165,Disjoncteur DIS-3069,Distribution électrique,Disjoncteur,16.56,2025-10-01,2026-02-01T02:23:00
+P00400,Détecteur ECL-2496,Éclairage,Détecteur,22.12,2025-12-05,2026-02-01T02:19:00
+P00359,Luminaire LED ECL-2216,Éclairage,Luminaire LED,78.40,2025-10-01,2026-02-01T02:00:00
+P00047,Contacteur DIS-9263,Distribution électrique,Contacteur,57.32,2025-10-01,2026-02-01T02:20:00
+P00091,Câble CAB-8303,Câblage,Câble,87.87,2025-10-01,2026-02-01T02:22:00
+P00193,Prise connectée DOM-2982,Domotique,Prise connectée,29.51,2025-10-01,2026-02-01T02:00:00
+P00030,Disjoncteur DIS-4396,Distribution électrique,Disjoncteur,14.88,2025-10-01,2026-02-01T02:21:00
+P00018,Prise connectée DOM-2325,Domotique,Prise connectée,71.62,2025-10-01,2026-02-01T02:38:00
+P00360,Variateur AUT-4684,Automatisme,Variateur,113.86,2025-10-01,2026-02-01T02:15:00
+P00398,Volet DOM-2792,Domotique,Volet,186.22,2025-10-01,2026-02-01T02:47:00
+P00205,Relais AUT-6439,Automatisme,Relais,54.55,2025-10-01,2026-02-01T02:26:00
+P00447,Goulotte CAB-6552,Câblage,Goulotte,44.13,2025-10-01,2026-02-01T02:38:00
+P00052,Variateur AUT-6075,Automatisme,Variateur,172.99,2025-10-01,2026-02-01T02:48:00
+P00333,Automate AUT-7080,Automatisme,Automate,55.74,2025-10-01,2026-02-01T02:40:00
+P00078,Interrupteur différentiel DIS-6064,Distribution électrique,Interrupteur différentiel,109.34,2025-10-01,2026-02-01T02:19:00
+P00351,Relais AUT-8885,Automatisme,Relais,394.27,2025-10-01,2026-02-01T02:31:00
+P00186,Goulotte CAB-6395,Câblage,Goulotte,19.21,2026-01-03,2026-02-01T02:38:00
+P00289,Relais AUT-7218,Automatisme,Relais,161.47,2025-10-01,2026-02-01T02:06:00
+P00017,Variateur AUT-4011,Automatisme,Variateur,15.71,2025-10-01,2026-02-01T02:43:00
+P00412,Chemin de câbles CAB-7469,Câblage,Chemin de câbles,85.18,2025-10-01,2026-02-01T02:49:00
+P00028,Interrupteur différentiel DIS-1397,Distribution électrique,Interrupteur différentiel,88.94,2025-10-01,2026-02-01T02:49:00
+P00328,Tableau DIS-9050,Distribution électrique,Tableau,52.33,2025-10-01,2026-02-01T02:48:00
+P00179,Volet DOM-9683,Domotique,Volet,170.66,2025-10-01,2026-02-01T02:35:00
+P00395,Prise connectée DOM-9293,Domotique,Prise connectée,128.99,2025-10-01,2026-02-01T02:22:00
+P00177,Thermostat DOM-3957,Domotique,Thermostat,126.49,2025-10-01,2026-02-01T02:24:00
+P00401,Disjoncteur DIS-7344,Distribution électrique,Disjoncteur,89.62,2025-10-01,2026-02-01T02:33:00
+P00377,Tableau DIS-3402,Distribution électrique,Tableau,95.65,2025-10-01,2026-02-01T02:53:00
+P00037,Volet DOM-2716,Domotique,Volet,39.42,2025-12-21,2026-02-01T02:19:00
+P00056,Chemin de câbles CAB-5403,Câblage,Chemin de câbles,676.13,2025-12-16,2026-02-01T02:31:00
+P00296,Prise connectée DOM-7129,Domotique,Prise connectée,50.67,2025-10-01,2026-02-01T02:17:00
+P00496,Thermostat DOM-2332,Domotique,Thermostat,104.85,2025-10-01,2026-02-01T02:28:00
+P00308,Tableau DIS-6441,Distribution électrique,Tableau,96.29,2025-10-01,2026-02-01T02:21:00
+P00297,Tableau DIS-4791,Distribution électrique,Tableau,38.73,2025-10-01,2026-02-01T02:04:00
+P00448,Capteur AUT-6720,Automatisme,Capteur,65.60,2025-10-01,2026-02-01T02:04:00
+P00228,Prise connectée DOM-9081,Domotique,Prise connectée,215.05,2025-10-01,2026-02-01T02:31:00
+P00175,Automate AUT-5565,Automatisme,Automate,70.14,2025-10-01,2026-02-01T02:31:00
+P00204,Goulotte CAB-2309,Câblage,Goulotte,53.27,2025-10-01,2026-02-01T02:17:00
+P00004,Câble CAB-3400,Câblage,Câble,50.60,2025-10-01,2026-02-01T02:30:00
+P00450,Détecteur ECL-5127,Éclairage,Détecteur,437.51,2025-10-01,2026-02-01T02:58:00
+P00242,Tableau DIS-2373,Distribution électrique,Tableau,25.72,2025-10-01,2026-02-01T02:27:00
+P00111,Interrupteur différentiel DIS-3032,Distribution électrique,Interrupteur différentiel,311.53,2025-12-04,2026-02-01T02:06:00
+P00283,Câble CAB-6060,Câblage,Câble,298.29,2025-10-01,2026-02-01T02:10:00
+P00039,Disjoncteur DIS-9305,Distribution électrique,Disjoncteur,89.05,2025-10-01,2026-02-01T02:45:00
+P00302,Connecteur CAB-7089,Câblage,Connecteur,34.91,2025-12-19,2026-02-01T02:54:00
+P00167,Luminaire LED ECL-9297,Éclairage,Luminaire LED,92.50,2025-10-01,2026-02-01T02:57:00
+P00055,Alarme SEC-1936,Sécurité,Alarme,24.96,2025-10-01,2026-02-01T02:31:00
+P00050,Luminaire LED ECL-3637,Éclairage,Luminaire LED,238.01,2025-10-01,2026-02-01T02:12:00
+P00455,Chemin de câbles CAB-7628,Câblage,Chemin de câbles,334.78,2026-01-10,2026-02-01T02:35:00
+P00472,Alarme SEC-7043,Sécurité,Alarme,13.56,2025-10-01,2026-02-01T02:30:00
+P00490,Alarme SEC-3582,Sécurité,Alarme,84.77,2025-10-01,2026-02-01T02:10:00
+P00322,Alarme SEC-8720,Sécurité,Alarme,27.39,2025-10-01,2026-02-01T02:28:00
+P00062,Caméra SEC-6181,Sécurité,Caméra,51.65,2025-10-01,2026-02-01T02:08:00
+P00011,Thermostat DOM-2919,Domotique,Thermostat,55.49,2025-10-01,2026-02-01T02:04:00
+P00448,Capteur AUT-6720,Automatisme,Capteur,67.94,2026-01-26,2026-02-01T02:50:00
+P00151,Chemin de câbles CAB-2098,Câblage,Chemin de câbles,180.79,2025-11-01,2026-02-01T02:22:00
+P00121,Chemin de câbles CAB-986,Câblage,Chemin de câbles,41.29,2025-10-01,2026-02-01T02:02:00
+P00347,Prise connectée DOM-1476,Domotique,Prise connectée,73.88,2025-10-01,2026-02-01T02:04:00
+P00073,Bloc secours ECL-1310,Éclairage,Bloc secours,82.86,2025-10-01,2026-02-01T02:53:00
+P00110,Interphone SEC-5192,Sécurité,Interphone,79.68,2025-10-01,2026-02-01T02:44:00
+P00036,Disjoncteur DIS-5182,Distribution électrique,Disjoncteur,16.12,2025-10-01,2026-02-01T02:41:00
+P00140,Luminaire LED ECL-3297,Éclairage,Luminaire LED,313.77,2025-11-27,2026-02-01T02:59:00
+P00231,Câble CAB-1925,Câblage,Câble,49.92,2025-10-01,2026-02-01T02:49:00
+P00412,Chemin de câbles CAB-7469,Câblage,Chemin de câbles,81.43,2026-01-02,2026-02-01T02:46:00
+P00022,Contacteur DIS-8223,Distribution électrique,Contacteur,111.26,2026-01-13,2026-02-01T02:12:00
+P00282,Disjoncteur DIS-5072,Distribution électrique,Disjoncteur,68.11,2025-10-01,2026-02-01T02:10:00
+P00356,Bloc secours ECL-1221,Éclairage,Bloc secours,73.84,2025-10-01,2026-02-01T02:41:00
+P00344,Chemin de câbles CAB-1858,Câblage,Chemin de câbles,930.02,2025-10-01,2026-02-01T02:23:00
+P00207,Relais AUT-2593,Automatisme,Relais,66.55,2025-10-01,2026-02-01T02:22:00
+P00324,Interrupteur différentiel DIS-7918,Distribution électrique,Interrupteur différentiel,35.23,2025-10-01,2026-02-01T02:50:00
+P00500,Goulotte CAB-900,Câblage,Goulotte,80.87,2025-10-01,2026-02-01T02:22:00
+P00380,Relais AUT-3864,Automatisme,Relais,799.89,2025-10-01,2026-02-01T02:57:00
+P00339,Alarme SEC-8202,Sécurité,Alarme,56.62,2026-01-24,2026-02-01T02:30:00
+P00186,Goulotte CAB-6395,Câblage,Goulotte,19.88,2025-10-01,2026-02-01T02:21:00
+P00306,Alarme SEC-5908,Sécurité,Alarme,58.29,2025-10-01,2026-02-01T02:50:00
+P00043,Caméra SEC-7420,Sécurité,Caméra,59.46,2025-10-01,2026-02-01T02:56:00
+P00035,Alarme SEC-5272,Sécurité,Alarme,67.44,2025-10-01,2026-02-01T02:02:00
+P00072,Luminaire LED ECL-3251,Éclairage,Luminaire LED,263.01,2025-10-01,2026-02-01T02:02:00
+P00116,Contrôle d'accès SEC-8800,Sécurité,Contrôle d'accès,23.16,2025-12-06,2026-02-01T02:59:00
+P00411,Interphone SEC-9805,Sécurité,Interphone,128.34,2026-01-10,2026-02-01T02:43:00
+P00456,Câble CAB-6538,Câblage,Câble,49.27,2025-10-01,2026-02-01T02:18:00
+P00154,Thermostat DOM-1102,Domotique,Thermostat,37.70,2025-10-01,2026-02-01T02:12:00
+P00189,Interrupteur différentiel DIS-2340,Distribution électrique,Interrupteur différentiel,11.11,2025-10-01,2026-02-01T02:44:00
+P00278,Relais AUT-3226,Automatisme,Relais,268.08,2025-10-01,2026-02-01T02:36:00
+P00411,Interphone SEC-9805,Sécurité,Interphone,121.63,2025-10-01,2026-02-01T02:30:00
+P00279,Détecteur ECL-7102,Éclairage,Détecteur,111.39,2025-10-01,2026-02-01T02:35:00
+P00267,Alarme SEC-9361,Sécurité,Alarme,460.94,2025-10-01,2026-02-01T02:59:00
+P00465,Détecteur ECL-7170,Éclairage,Détecteur,106.50,2025-10-01,2026-02-01T02:41:00
+P00086,Projecteur ECL-4959,Éclairage,Projecteur,44.28,2025-10-01,2026-02-01T02:50:00
+P00168,Thermostat DOM-9451,Domotique,Thermostat,66.62,2025-10-01,2026-01-31T20:19:00
+P00391,Caméra SEC-8150,Sécurité,Caméra,189.14,2025-10-01,2026-02-01T02:08:00
+P00126,Câble CAB-8842,Câblage,Câble,34.69,2025-10-01,2026-02-01T02:24:00
+P00489,Chemin de câbles CAB-682,Câblage,Chemin de câbles,56.88,2025-10-01,2026-02-01T02:16:00
+P00135,Détecteur ECL-9967,Éclairage,Détecteur,100.14,2025-10-01,2026-02-01T02:00:00
+P00307,Variateur AUT-506,Automatisme,Variateur,53.43,2025-10-01,2026-02-01T02:58:00
+P00019,Contacteur DIS-7465,distribution électrique,Contacteur,32.94,2025-10-01,2026-02-01T02:12:00
+P00206,Bloc secours ECL-8402,Éclairage,Bloc secours,78.84,2025-12-14,2026-02-01T02:39:00
+P00386,Thermostat DOM-4297,Domotique,Thermostat,341.42,2025-10-01,2026-02-01T02:52:00
+P00254,Passerelle DOM-3850,Domotique,Passerelle,55.20,2025-10-01,2026-02-01T02:04:00
+P00301,Passerelle DOM-9685,Domotique,Passerelle,131.84,2025-10-01,2026-02-01T02:47:00
+P00355,Interphone SEC-4193,Sécurité,Interphone,129.08,2025-10-01,2026-02-01T02:48:00
+P00320,Volet DOM-5650,Domotique,Volet,56.14,2025-10-01,2026-02-01T02:48:00
+P00422,Luminaire LED ECL-5886,Éclairage,Luminaire LED,18.62,2025-10-01,2026-02-01T02:27:00
+P00022,Contacteur DIS-8223,Distribution électrique,Contacteur,106.36,2025-10-01,2026-02-01T02:52:00
+P00098,Thermostat DOM-4791,Domotique,Thermostat,115.88,2025-10-01,2026-02-01T02:05:00
+P00079,Bloc secours ECL-1156,Éclairage,Bloc secours,280.63,2025-12-15,2026-02-01T02:50:00
+P00387,Tableau DIS-995,Distribution électrique,Tableau,89.09,2025-10-01,2026-02-01T02:50:00
+P00209,Volet DOM-9543,Domotique,Volet,189.43,2025-10-01,2026-02-01T02:24:00
+P00369,Thermostat DOM-8025,Domotique,Thermostat,41.86,2025-10-01,2026-02-01T02:17:00
+P00260,Goulotte CAB-4182,Câblage,Goulotte,113.41,2025-10-01,2026-02-01T02:27:00
+P00291,Capteur AUT-987,Automatisme,Capteur,-66.78,2025-10-02,2026-02-01T02:41:00
+P00463,Contrôle d'accès SEC-6993,Automatisme,Automate,15.73,2025-11-07,2026-02-01T02:52:00
+P00222,Interrupteur différentiel DIS-1051,Distribution électrique,Interrupteur différentiel,81.62,2025-10-01,2026-02-01T02:26:00
+P00281,Contacteur DIS-3031,Distribution électrique,Contacteur,31.63,2025-10-01,2026-02-01T02:14:00
+P00006,Bloc secours ECL-1420,Éclairage,Bloc secours,72.52,2025-10-01,2026-02-01T02:32:00
+P00064,Détecteur ECL-7802,Éclairage,Détecteur,237.51,2025-12-20,2026-02-01T02:10:00
+P00170,Interphone SEC-4431,Sécurité,Interphone,7.68,2025-10-01,2026-02-01T02:22:00
+P00099,Relais AUT-8243,Automatisme,Relais,41.15,2026-01-14,2026-02-01T02:27:00
+P00291,Capteur AUT-987,Automatisme,Capteur,66.78,2025-10-01,2026-02-01T02:41:00
+P00473,Bloc secours ECL-8893,Éclairage,Bloc secours,102.24,2026-01-08,2026-02-01T02:15:00
+P00275,Projecteur ECL-5929,Éclairage,Projecteur,120.75,2025-10-01,2026-02-01T02:06:00
+P00317,Bloc secours ECL-3892,Éclairage,Bloc secours,141.28,2025-10-01,2026-02-01T02:55:00
+P00140,Luminaire LED ECL-3297,Éclairage,Luminaire LED,290.17,2025-10-01,2026-02-01T02:17:00
+P00247,Automate AUT-3923,Automatisme,Automate,643.17,2025-10-01,2026-02-01T02:51:00
+P00144,Disjoncteur DIS-7864,Distribution électrique,Disjoncteur,96.17,2025-12-07,2026-02-01T02:36:00
+P00393,Détecteur ECL-3883,Éclairage,Détecteur,25.32,2025-12-18,2026-02-01T02:31:00
+P00023,Interrupteur différentiel DIS-2394,Distribution électrique,Interrupteur différentiel,1098.56,2025-10-01,2026-02-01T02:41:00
+P00381,Variateur AUT-8291,Automatisme,Variateur,157.27,2025-10-01,2026-02-01T02:08:00
+P00470,Interrupteur différentiel DIS-7885,Distribution électrique,Interrupteur différentiel,522.42,2025-11-03,2026-02-01T02:36:00
+P00305,Variateur AUT-3136,Automatisme,Variateur,292.60,2025-10-01,2026-02-01T02:33:00
+P00192,Bloc secours ECL-9208,Éclairage,Bloc secours,69.44,2026-01-05,2026-02-01T02:30:00
+P00300,Détecteur ECL-9624,Éclairage,Détecteur,58.99,2025-12-20,2026-02-01T02:18:00
+P00323,Prise connectée DOM-308,Domotique,Prise connectée,36.99,2025-10-01,2026-02-01T02:03:00
+P00299,Luminaire LED ECL-541,Éclairage,Luminaire LED,161.75,2025-10-01,2026-02-01T02:48:00
+P00312,Thermostat DOM-7658,domotique,Thermostat,161.97,2025-12-29,2026-02-01T02:47:00
+P00495,Détecteur ECL-5051,Éclairage,Détecteur,60.51,2025-10-01,2026-02-01T02:46:00
+P00443,Chemin de câbles CAB-2729,Câblage,Chemin de câbles,25.64,2025-10-01,2026-02-01T02:37:00
+P00201,Disjoncteur DIS-9762,Distribution électrique,Disjoncteur,51.53,2025-11-05,2026-02-01T02:08:00
+P00334,Relais AUT-2008,Automatisme,Relais,27.86,2025-10-01,2026-02-01T02:07:00
+P00257,Bloc secours ECL-9102,Éclairage,Bloc secours,120.63,2025-10-01,2026-02-01T02:37:00
+P00213,Goulotte CAB-188,Câblage,Goulotte,103.74,2025-10-01,2026-02-01T02:54:00
+P00105,Goulotte CAB-6304, Câblage ,Goulotte,25.62,2026-01-02,2026-02-01T02:28:00
+P00159,Caméra SEC-5560,Sécurité,Caméra,30.36,2025-11-30,2026-02-01T02:36:00
+P00113,Projecteur ECL-2315,Éclairage,Projecteur,81.98,2025-10-01,2026-02-01T02:36:00
+P00001,Chemin de câbles CAB-6918,Câblage,Chemin de câbles,133.44,2026-01-27,2026-02-01T02:26:00
+P00364,Contrôle d'accès SEC-6615,Sécurité,Contrôle d'accès,191.18,2025-10-01,2026-02-01T02:29:00
+P00206,Bloc secours ECL-8402,Éclairage,Bloc secours,87.84,2025-10-01,2026-02-01T02:48:00
+P00310,Luminaire LED ECL-1501,Éclairage,Luminaire LED,62.59,2025-10-01,2026-02-01T02:55:00
+P00069,Passerelle DOM-6829,Domotique,Passerelle,18.21,2025-10-01,2026-02-01T02:25:00
+P00188,Alarme SEC-1615,Sécurité,Alarme,200.37,2025-10-01,2026-02-01T02:15:00
+P00034,Caméra SEC-348,Câblage,Câble,172.28,2026-01-25,2026-02-01T02:32:00
+P00388,Tableau DIS-2735,Distribution électrique,Tableau,409.38,2025-10-01,2026-02-01T02:17:00
+P00373,Contrôle d'accès SEC-3149,Sécurité,Contrôle d'accès,20.19,2025-10-01,2026-02-01T02:26:00
+P00219,Automate AUT-3971,Automatisme,Automate,52.68,2025-10-01,2026-02-01T02:29:00
+P00202,Détecteur ECL-8232,Éclairage,Détecteur,362.69,2025-10-01,2026-02-01T02:16:00
+P00157,Luminaire LED ECL-5293,Éclairage,Luminaire LED,120.93,2025-10-01,2026-02-01T02:28:00
+P00429,Passerelle DOM-2116,Domotique,Passerelle,9.95,2025-10-01,2026-02-01T02:06:00
+P00442,Prise connectée DOM-1806,Domotique,Prise connectée,138.60,2025-10-01,2026-02-01T02:46:00
+P00249,Tableau DIS-1493,Distribution électrique,Tableau,64.46,2025-10-01,2026-02-01T02:21:00
+P00093,Détecteur ECL-5018,Éclairage,Détecteur,100.98,2025-10-01,2026-02-01T02:36:00
+P00181,Contacteur DIS-8935,Distribution électrique,Contacteur,106.74,2025-10-01,2026-02-01T02:49:00
+P00288,Goulotte CAB-3348,Câblage,Goulotte,89.24,2025-10-01,2026-02-01T02:50:00
+P00444,Capteur AUT-657,Automatisme,Capteur,217.26,2025-10-01,2026-02-01T02:52:00
+P00054,Thermostat DOM-8089,Domotique,Thermostat,32.45,2025-10-01,2026-02-01T02:39:00
+P00210,Tableau DIS-6830,Distribution électrique,Tableau,60.47,2025-10-01,2026-02-01T02:49:00
+P00375,Volet DOM-2091,Domotique,Volet,99.67,2025-10-01,2026-02-01T02:16:00
+P00225,Tableau DIS-5894,Distribution électrique,Tableau,29.60,2025-10-01,2026-02-01T02:44:00
+P00025,Prise connectée DOM-503,Domotique,Prise connectée,34.94,2025-10-01,2026-02-01T02:20:00
+P00068,Interrupteur différentiel DIS-3025,Distribution électrique,Interrupteur différentiel,45.10,2025-10-01,2026-02-01T02:40:00
+P00394,Caméra SEC-4234,Sécurité,Caméra,36.86,2025-10-01,2026-02-01T02:22:00
+P00270,Capteur AUT-702,Automatisme,Capteur,66.18,2025-10-01,2026-02-01T02:13:00
+P00009,Passerelle DOM-187,Domotique,Passerelle,46.09,2025-10-01,2026-02-01T02:23:00
+P00473,Bloc secours ECL-8893,Éclairage,Bloc secours,108.14,2025-10-01,2026-02-01T02:46:00
+P00010,Variateur AUT-147,Automatisme,Variateur,266.56,2025-10-01,2026-02-01T02:51:00
+P00392,Contacteur DIS-1042,Distribution électrique,Contacteur,18.87,2026-01-17,2026-02-01T02:37:00
+P00221,Automate AUT-9551,Automatisme,Automate,61.26,2025-11-03,2026-02-01T02:28:00
+P00264,Automate AUT-5073,Automatisme,Automate,128.88,2025-11-18,2026-02-01T02:54:00
+P00336,Caméra SEC-5909,Sécurité,Caméra,117.82,2025-12-16,2026-02-01T02:24:00
+P00376,Relais AUT-178,Automatisme,Relais,268.45,2025-10-01,2026-02-01T02:51:00
+P00107,Prise connectée DOM-6171,Domotique,Prise connectée,34.79,2025-10-01,2026-02-01T02:54:00
+P00453,Passerelle DOM-7259,Domotique,Passerelle,154.97,2025-10-01,2026-02-01T02:31:00
+P00379,Relais AUT-4970,Automatisme,Relais,85.90,2025-10-01,2026-02-01T02:02:00
+P00361,Caméra SEC-3000,Sécurité,Caméra,83.29,2025-10-01,2026-02-01T02:15:00
+P00224,Luminaire LED ECL-2000,Éclairage,Luminaire LED,70.84,2025-10-01,2026-02-01T02:26:00
+P00259,Passerelle DOM-9343,Domotique,Passerelle,63.06,2025-10-01,2026-02-01T02:16:00
+P00491,Projecteur ECL-5904,Éclairage,Projecteur,63.08,2025-10-01,2026-02-01T02:30:00
+P00289,Relais AUT-7218,Automatisme,Relais,169.90,2026-01-29,2026-02-01T02:58:00
+P00102,Contacteur DIS-2788,Distribution électrique,Contacteur,23.39,2025-10-01,2026-02-01T02:54:00
+P00133,Contacteur DIS-6057,Distribution électrique,Contacteur,72.90,2025-10-01,2026-02-01T02:52:00
+P00232,Volet DOM-959,Domotique,Volet,37.40,2025-12-27,2026-02-01T02:52:00
+P00097,Tableau DIS-889,Distribution électrique,Tableau,89.94,2025-12-16,2026-02-01T02:51:00
+P00108,Volet DOM-1356,Domotique,Volet,106.10,2025-10-01,2026-02-01T02:20:00
+P00316,Passerelle DOM-7846,Domotique,Passerelle,317.79,2025-12-20,2026-02-01T02:21:00
+P00272,Câble CAB-1417,Câblage,Câble,39.37,2025-12-20,2026-02-01T02:32:00
+P00493,Contacteur DIS-1356,Distribution électrique,Contacteur,34.12,2025-10-01,2026-02-01T02:44:00
+P00327,Automate AUT-2972,Automatisme,Automate,64.74,2025-10-01,2026-02-01T02:00:00
+P00498,Goulotte CAB-953,Câblage,Goulotte,450.68,2025-10-01,2026-02-01T02:38:00
+P00458,Câble CAB-4179,Câblage,Câble,48.67,2026-01-18,2026-02-01T02:52:00
+P00462,Luminaire LED ECL-2871,Éclairage,Luminaire LED,44.11,2025-10-01,2026-02-01T02:00:00
+P00083,Détecteur ECL-136,Éclairage,Détecteur,935.75,2025-10-01,2026-02-01T02:42:00
+P00471,Câble CAB-2351,Câblage,Câble,174.15,2025-10-01,2026-02-01T02:40:00
+P00137,Volet DOM-3500,Domotique,Volet,7.88,2025-10-01,2026-02-01T02:22:00
+P00090,Contacteur DIS-4057,Distribution électrique,Contacteur,50.22,2025-10-01,2026-02-01T02:04:00
+P00040,Contacteur DIS-7653,Distribution électrique,Contacteur,58.61,2025-10-01,2026-02-01T02:52:00
+P00438,Contacteur DIS-7776,Distribution électrique,Contacteur,53.90,2025-10-01,2026-02-01T02:52:00
+P00255,Interrupteur différentiel DIS-1297,Distribution électrique,Interrupteur différentiel,49.21,2025-12-06,2026-02-01T02:25:00
+P00353,Contacteur DIS-317,Distribution électrique,Contacteur,14.30,2025-10-01,2026-02-01T02:35:00
+P00467,Interrupteur différentiel DIS-277,Distribution électrique,Interrupteur différentiel,30.08,2025-12-02,2026-02-01T02:09:00
+P00333,Automate AUT-7080,Automatisme,Automate,53.71,2025-12-11,2026-02-01T02:24:00
+P00181,Contacteur DIS-8935,Distribution électrique,Contacteur,98.90,2025-11-18,2026-02-01T02:40:00
+P00058,Thermostat DOM-1195,Domotique,Thermostat,12.62,2025-10-01,2026-02-01T02:51:00
+P00461,Relais AUT-6520,Automatisme,Relais,68.51,2026-01-19,2026-02-01T02:26:00
+P00363,Relais AUT-7373,Automatisme,Relais,65.84,2025-10-01,2026-02-01T02:32:00
+P00418,Tableau DIS-7947,Distribution électrique,Tableau,97.88,2025-10-01,2026-02-01T02:35:00
+P00067,Contrôle d'accès SEC-8964,Sécurité,Contrôle d'accès,45.13,2025-12-14,2026-02-01T02:50:00
+P00282,Disjoncteur DIS-5072,Distribution électrique,Disjoncteur,68.11,2025-10-01,2026-02-01T02:10:00
+P00130,Thermostat DOM-9016,Domotique,Thermostat,21.58,2025-12-07,2026-02-01T02:37:00
+P00192,Bloc secours ECL-9208,Éclairage,Bloc secours,65.26,2025-10-01,2026-02-01T02:28:00
+P00397,Passerelle DOM-8687,Domotique,Passerelle,151.37,2025-10-01,2026-02-01T02:38:00
+P00122,Contacteur DIS-9636,Distribution électrique,Contacteur,35.66,2025-10-01,2026-02-01T02:38:00
+P00142,Thermostat DOM-6098,Domotique,Thermostat,68.12,2025-10-01,2026-02-01T02:10:00
+P00261,Passerelle DOM-7437,Domotique,Passerelle,60.27,2025-10-01,2026-02-01T02:43:00
+P00274,Projecteur ECL-832,Éclairage,Projecteur,124.14,2026-01-05,2026-02-01T02:35:00
+P00118,Goulotte CAB-8563,Câblage,Goulotte,253.71,2025-12-01,2026-02-01T02:18:00
+P00488,Interrupteur différentiel DIS-9383,Distribution électrique,Interrupteur différentiel,15.96,2025-10-01,2026-02-01T02:16:00
+P00091,Câble CAB-8303,Câblage,Câble,83.57,2025-11-17,2026-02-01T02:59:00
+P00159,Caméra SEC-5560,Sécurité,Caméra,32.00,2025-10-01,2026-02-01T02:33:00
+P00352,Automate AUT-5804,Automatisme,Automate,28.21,2025-10-01,2026-02-01T02:12:00
+P00248,Détecteur ECL-407,Éclairage,Détecteur,57.77,2025-10-01,2026-02-01T02:02:00
+P00127,Caméra SEC-9780,Sécurité,Caméra,54.82,2025-10-01,2026-02-01T02:00:00
+P00029,Prise connectée DOM-9733,Domotique,Prise connectée,99.87,2025-10-01,2026-02-01T02:34:00
+P00235,Volet DOM-4844,Domotique,Volet,34.61,2025-10-01,2026-02-01T02:12:00
+P00125,Goulotte CAB-6123,Câblage,Goulotte,99.24,2025-10-01,2026-02-01T02:14:00
+P00331,Interphone SEC-617,Sécurité,Interphone,865.02,2025-10-01,2026-02-01T02:05:00
+P00463,Contrôle d'accès SEC-6993,Sécurité,Contrôle d'accès,14.25,2025-10-01,2026-02-01T02:45:00
+P00223,Tableau DIS-2590,Distribution électrique,Tableau,186.05,2025-10-01,2026-02-01T02:39:00
+P00470,Interrupteur différentiel DIS-7885,Distribution électrique,Interrupteur différentiel,468.90,2025-10-01,2026-02-01T02:31:00
+P00365,Capteur AUT-668,Automatisme,Capteur,196.75,2025-10-01,2026-02-01T02:48:00
+P00396,Capteur AUT-3008,Automatisme,Capteur,63.13,2025-10-01,2026-02-01T02:48:00
+P00314,Passerelle DOM-6025,Domotique,Passerelle,94.64,2025-10-01,2026-02-01T02:28:00
+P00015,Contrôle d'accès SEC-8433,Sécurité,Contrôle d'accès,116.99,2025-10-01,2026-02-01T02:18:00
+P00200,Automate AUT-6046,Automatisme,Automate,21.89,2025-10-01,2026-02-01T02:45:00
+P00267,Alarme SEC-9361,Sécurité,Alarme,484.74,2026-01-18,2026-02-01T02:19:00
+P00483,Variateur AUT-4458,Automatisme,Variateur,63.29,2025-10-01,2026-02-01T02:37:00
+P00024,Câble CAB-6293,Câblage,Câble,41.72,2025-10-01,2026-02-01T02:40:00
+P00481,Relais AUT-6423,Automatisme,Relais,15.35,2025-10-01,2026-02-01T02:42:00
+P00340,Contacteur DIS-6083,Distribution électrique,Contacteur,161.43,2025-10-01,2026-02-01T02:46:00
+P00081,Interrupteur différentiel DIS-2300,Distribution électrique,Interrupteur différentiel,561.90,2025-10-01,2026-02-01T02:01:00
+P00480,Goulotte CAB-529,Câblage,Goulotte,28.30,2025-10-01,2026-02-01T02:42:00
+P00049,Volet DOM-2234,Domotique,Volet,71.74,2025-10-01,2026-02-01T02:18:00
+P00194,Thermostat DOM-9543,Domotique,Thermostat,52.24,2025-10-01,2026-02-01T02:43:00
+P00406,Automate AUT-637,Automatisme,Automate,150.15,2025-10-01,2026-02-01T02:04:00
+P00137,Volet DOM-3500,Domotique,Volet,8.59,2026-01-02,2026-02-01T02:21:00
+P00300,Détecteur ECL-9624,Éclairage,Détecteur,54.89,2025-10-01,2026-02-01T02:02:00
+P00425,Disjoncteur DIS-1472,Distribution électrique,Disjoncteur,521.15,2025-10-01,2026-02-01T02:04:00
+P00024,Câble CAB-6293,Sécurité,Interphone,45.08,2025-11-27,2026-02-01T02:19:00
+P00071,Passerelle DOM-939,Domotique,Passerelle,55.80,2025-12-12,2026-02-01T02:08:00
+P00466,Chemin de câbles CAB-6554,Câblage,Chemin de câbles,11.85,2025-10-01,2026-02-01T02:35:00
+P00486,Relais AUT-8379,Automatisme,Relais,635.61,2025-10-01,2026-02-01T02:16:00
+P00075,Thermostat DOM-4596,Domotique,Thermostat,442.10,2025-10-01,2026-02-01T02:05:00
+P00321,Interphone SEC-2665,Sécurité,Interphone,37.82,2025-10-01,2026-02-01T02:41:00
+P00155,Câble CAB-6956,Câblage,Câble,101.35,2025-12-05,2026-02-01T02:29:00
+P00023,Interrupteur différentiel DIS-2394,Automatisme,Automate,1166.87,2025-11-13,2026-02-01T02:28:00
+P00368,Prise connectée DOM-4955,Domotique,Prise connectée,99.12,2025-10-01,2026-02-01T02:22:00
+P00432,Passerelle DOM-7377,Domotique,Passerelle,60.63,2025-10-01,2026-02-01T02:26:00
+P00311,Thermostat DOM-5395,Domotique,Thermostat,64.78,2025-10-01,2026-02-01T02:29:00
+P00059,Passerelle DOM-9251,Domotique,Passerelle,34.75,2025-10-01,2026-02-01T02:22:00
+P00151,Chemin de câbles CAB-2098,Câblage,Chemin de câbles,192.58,2025-10-01,2026-02-01T02:09:00
+P00221,Automate AUT-9551,Automatisme,Automate,56.23,2025-10-01,2026-02-01T02:10:00
+P00061,Bloc secours ECL-789,Éclairage,Bloc secours,142.97,2025-10-01,2026-02-01T02:57:00
+P00117,Thermostat DOM-1313,Domotique,Thermostat,61.90,2025-10-01,2026-02-01T02:53:00
+P00286,Contacteur DIS-3725,Distribution électrique,Contacteur,330.23,2025-10-01,2026-02-01T02:04:00
+P00251,Chemin de câbles CAB-8308,Câblage,Chemin de câbles,56.98,2025-10-01,2026-02-01T02:38:00
+P00216,Câble CAB-8479,Câblage,Câble,55.36,2025-10-01,2026-02-01T02:22:00
+P00144,Disjoncteur DIS-7864,Distribution électrique,Disjoncteur,96.17,2025-12-07,2026-02-01T02:36:00
+P00038,Câble CAB-9442,Câblage,Câble,1276.01,2025-10-01,2026-02-01T02:43:00
+P00254,Passerelle DOM-3850,Domotique,Passerelle,49.10,2026-01-03,2026-02-01T02:21:00
+P00390,Projecteur ECL-5278,Éclairage,Projecteur,8.26,2025-10-01,2026-02-01T02:18:00
+P00041,Caméra SEC-637,Sécurité,Caméra,39.90,2025-10-01,2026-02-01T02:06:00
+P00237,Passerelle DOM-3636,Domotique,Passerelle,30.94,2025-12-14,2026-02-01T02:36:00
+P00329,Chemin de câbles CAB-9887,Câblage,Chemin de câbles,59.67,2025-10-01,2026-02-01T02:32:00
+P00104,Détecteur ECL-6633,Éclairage,Détecteur,8.36,2025-10-01,2026-02-01T02:29:00
+P00370,Goulotte CAB-3016,Câblage,Goulotte,43.56,2025-10-01,2026-02-01T02:28:00
+P00474,Automate AUT-1334,Automatisme,Automate,32.94,2025-10-01,2026-02-01T02:08:00
+P00493,Contacteur DIS-1356,Distribution électrique,Contacteur,36.70,2025-12-19,2026-02-01T02:31:00
+P00461,Relais AUT-6520,Automatisme,Relais,70.73,2025-10-01,2026-02-01T02:18:00
+P00399,Volet DOM-1111,Domotique,Volet,48.76,2025-10-01,2026-02-01T02:38:00
+P00203,Interrupteur différentiel DIS-272,Distribution électrique,Interrupteur différentiel,20.19,2025-10-01,2026-02-01T02:44:00
+P00279,Détecteur ECL-7102,Éclairage,Détecteur,116.79,2025-11-12,2026-02-01T02:47:00
+P00230,Capteur AUT-4373,Automatisme,Capteur,85.95,2025-10-01,2026-02-01T02:38:00
+P00109,Caméra SEC-2071,Sécurité,Caméra,7.05,2025-10-01,2026-02-01T02:08:00
+P00166,Volet DOM-4778,Domotique,Volet,76.94,2025-10-01,2026-02-01T02:10:00
+P00084,Caméra SEC-7228,Sécurité,Caméra,243.47,2025-10-01,2026-02-01T02:48:00
+P00441,Passerelle DOM-9135,Domotique,Passerelle,108.26,2025-12-08,2026-02-01T02:48:00
+P00393,Détecteur ECL-3883,Éclairage,Détecteur,24.50,2025-10-01,2026-02-01T02:06:00
+P00150,Alarme SEC-9293,Sécurité,Alarme,130.51,2025-10-01,2026-02-01T02:59:00
+P00130,Thermostat DOM-9016,Domotique,Thermostat,24.01,2026-01-13,2026-02-01T02:44:00
+P00115,Contrôle d'accès SEC-6149,Sécurité,Contrôle d'accès,86.70,2025-10-01,2026-02-01T02:49:00
+P00497,Détecteur ECL-2159,Éclairage,Détecteur,36.28,2025-10-01,2026-02-01T02:16:00
+P00003,Thermostat DOM-8496,Domotique,Thermostat,128.93,2025-10-01,2026-02-01T02:16:00
+P00187,Contacteur DIS-4942,distribution électrique,Contacteur,12.17,2025-10-01,2026-02-01T02:21:00
+P00227,Détecteur ECL-4449,Éclairage,Détecteur,171.48,2025-10-01,2026-02-01T02:37:00
+P00388,Tableau DIS-2735,Distribution électrique,Tableau,431.71,2025-11-03,2026-02-01T02:22:00
+P00220,Automate AUT-341,Automatisme,Automate,109.04,2025-10-01,2026-02-01T02:23:00
+P00127,Caméra SEC-9780,Sécurité,Caméra,56.58,2025-11-03,2026-02-01T02:38:00
+P00245,Variateur AUT-2890,Automatisme,Variateur,186.01,2025-12-19,2026-02-01T02:30:00
+P00082,Bloc secours ECL-9774,Éclairage,Bloc secours,114.61,2025-10-01,2026-02-01T02:49:00
+P00013,Goulotte CAB-9011,Câblage,Goulotte,127.45,2025-10-01,2026-02-01T02:27:00
+P00077,Détecteur ECL-9919,Éclairage,Détecteur,36.73,2025-10-01,2026-02-01T02:56:00
+P00198,Goulotte CAB-7775,Câblage,Goulotte,45.36,2025-10-01,2026-02-01T02:30:00
+P00294,Détecteur ECL-8655,Éclairage,Détecteur,41.68,2025-10-01,2026-02-01T02:27:00
+P00392,Contacteur DIS-1042,Distribution électrique,Contacteur,21.40,2025-10-01,2026-02-01T02:11:00
+P00354,Disjoncteur DIS-8031,Distribution électrique,Disjoncteur,50.35,2025-10-01,2026-02-01T02:02:00
+P00361,Caméra SEC-3000,Sécurité,Caméra,90.33,2025-11-11,2026-02-01T02:41:00
+P00208,Contacteur DIS-6664, Distribution électrique ,Contacteur,51.35,2025-10-01,2026-02-01T02:33:00
+P00067,Contrôle d'accès SEC-8964,Sécurité,Contrôle d'accès,42.12,2025-10-01,2026-02-01T02:40:00
+P00312,Thermostat DOM-7658,Domotique,Thermostat,152.77,2025-10-01,2026-02-01T02:47:00
+P00413,Projecteur ECL-8169,Éclairage,Projecteur,219.70,2025-10-01,2026-02-01T02:55:00
+P00005,Contacteur DIS-9842,Distribution électrique,Contacteur,21.04,2025-10-01,2026-02-01T02:51:00
+P00455,Chemin de câbles CAB-7628,Câblage,Chemin de câbles,349.20,2025-10-01,2026-02-01T02:47:00
+P00475,Projecteur ECL-4168,Éclairage,Projecteur,158.14,2025-12-02,2026-02-01T02:05:00
+P00426,Interphone SEC-4856,SÉCURITÉ,Interphone,87.28,2025-10-01,2026-02-01T02:36:00
+P00414,Alarme SEC-3735,Sécurité,Alarme,150.19,2025-10-01,2026-02-01T02:45:00
+P00482,Passerelle DOM-5149,Domotique,Passerelle,44.59,2025-10-01,2026-02-01T02:32:00
+P00119,Disjoncteur DIS-1688,DISTRIBUTION ÉLECTRIQUE,Disjoncteur,82.57,2025-10-01,2026-02-01T02:32:00
+P00266,Chemin de câbles CAB-8463,Câblage,Chemin de câbles,102.97,2025-12-17,2026-02-01T02:13:00
+P00252,Interphone SEC-9330,Sécurité,Interphone,135.59,2025-12-15,2026-02-01T02:51:00
+P00419,Volet DOM-9744,Domotique,Volet,71.10,2025-10-01,2026-02-01T02:37:00
+P00012,Thermostat DOM-3950,Domotique,Thermostat,19.43,2025-10-01,2026-02-01T02:47:00
+P00139,Variateur AUT-7980,Automatisme,Variateur,39.94,2025-10-01,2026-02-01T02:27:00
+P00025,Prise connectée DOM-503,Domotique,Prise connectée,37.49,2025-12-04,2026-02-01T02:52:00
+P00348,Luminaire LED ECL-7016,Éclairage,Luminaire LED,166.47,2025-10-01,2026-02-01T02:44:00
+P00138,Interphone SEC-1881,Sécurité,Interphone,220.36,2025-10-01,2026-02-01T02:19:00
+P00440,Volet DOM-5204,Domotique,Volet,33.17,2025-10-01,2026-02-01T02:10:00
+P00233,Interrupteur différentiel DIS-533,Distribution électrique,Interrupteur différentiel,150.44,2025-10-01,2026-02-01T02:01:00
+P00485,Thermostat DOM-4790,Domotique,Thermostat,122.81,2025-10-01,2026-02-01T02:28:00
+P00094,Connecteur CAB-3352,Câblage,Connecteur,37.13,2025-10-01,2026-02-01T02:34:00
+P00070,Contacteur DIS-1406,Distribution électrique,Contacteur,84.67,2025-10-01,2026-02-01T02:19:00
+P00152,Disjoncteur DIS-8627,Distribution électrique,Disjoncteur,157.69,2025-10-01,2026-02-01T02:55:00
+P00149,Interphone SEC-1220,Sécurité,Interphone,140.80,2025-10-01,2026-02-01T02:13:00
+P00383,Bloc secours ECL-8359,Éclairage,Bloc secours,111.11,2025-12-20,2026-02-01T02:50:00
+P00056,Chemin de câbles CAB-5403,Câblage,Chemin de câbles,721.41,2025-10-01,2026-02-01T02:16:00
+P00263,Disjoncteur DIS-2901,Distribution électrique,Disjoncteur,66.87,2025-10-01,2026-02-01T02:50:00
+P00074,Passerelle DOM-9285,Domotique,Passerelle,379.20,2025-10-01,2026-02-01T02:11:00
+P00123,Variateur AUT-2447,Automatisme,Variateur,81.46,2025-12-15,2026-02-01T02:00:00
+P00212,Tableau DIS-5925,Distribution électrique,Tableau,23.66,2025-10-01,2026-02-01T02:49:00
+P00095,Disjoncteur DIS-425,Distribution électrique,Disjoncteur,38.82,2025-10-01,2026-02-01T02:58:00
+P00269,Interrupteur différentiel DIS-5060,Distribution électrique,Interrupteur différentiel,16.47,2025-12-07,2026-02-01T02:35:00
+P00357,Projecteur ECL-3496,Éclairage,Projecteur,302.41,2025-10-01,2026-02-01T02:53:00
+P00178,Interrupteur différentiel DIS-7798,Distribution électrique,Interrupteur différentiel,172.60,2025-10-01,2026-02-01T02:24:00
+P00427,Luminaire LED ECL-8056,Éclairage,Luminaire LED,314.67,2025-10-01,2026-02-01T02:03:00
+P00153,Interrupteur différentiel DIS-4624,DISTRIBUTION ÉLECTRIQUE,Interrupteur différentiel,33.65,2025-10-01,2026-02-01T02:06:00
+P00350,Variateur AUT-774,Automatisme,Variateur,9.32,2025-10-01,2026-02-01T02:11:00
+P00262,Prise connectée DOM-1814,Domotique,Prise connectée,54.67,2025-10-01,2026-02-01T02:04:00
+P00088,Alarme SEC-6862,Sécurité,Alarme,126.61,2025-10-01,2026-02-01T02:46:00
+P00106,Bloc secours ECL-4698,ÉCLAIRAGE,Bloc secours,213.20,2025-10-01,2026-02-01T02:19:00
+P00234,Luminaire LED ECL-9878,Éclairage,Luminaire LED,64.78,2025-10-01,2026-02-01T02:51:00
+P00451,Interrupteur différentiel DIS-8977,Distribution électrique,Interrupteur différentiel,50.15,2025-10-01,2026-02-01T02:21:00
+P00229,Contrôle d'accès SEC-743,Sécurité,Contrôle d'accès,65.58,2025-10-01,2026-02-01T02:01:00
+P00469,Passerelle DOM-9388,Domotique,Passerelle,38.76,2025-10-01,2026-02-01T02:20:00
+P00484,Interrupteur différentiel DIS-2407,Distribution électrique,Interrupteur différentiel,434.64,2025-10-01,2026-02-01T02:01:00
+P00156,Connecteur CAB-6711,Câblage,Connecteur,24.31,2025-10-01,2026-02-01T02:15:00
+P00343,Interphone SEC-6555,Sécurité,Interphone,58.21,2025-10-01,2026-02-01T02:08:00
+P00367,Automate AUT-1500,Automatisme,Automate,430.64,2025-10-01,2026-02-01T02:23:00
+P00431,Thermostat DOM-6743,Domotique,Thermostat,74.63,2025-10-01,2026-02-01T02:45:00
+P00366,Thermostat DOM-6603,Domotique,Thermostat,76.76,2025-10-01,2026-02-01T02:15:00
+P00211,Interrupteur différentiel DIS-8091,Distribution électrique,Interrupteur différentiel,128.86,2025-10-01,2026-02-01T02:58:00
+P00434,Interrupteur différentiel DIS-8766,Distribution électrique,Interrupteur différentiel,50.04,2025-10-01,2026-02-01T02:03:00
+P00424,Contacteur DIS-8364,Distribution électrique,Contacteur,101.17,2025-10-01,2026-02-01T02:10:00
+P00342,Variateur AUT-6878,Automatisme,Variateur,128.64,2025-10-01,2026-02-01T02:08:00
+P00034,Caméra SEC-348,Sécurité,Caméra,182.06,2025-10-01,2026-02-01T02:53:00
+P00457,Goulotte CAB-3810, Câblage ,Goulotte,69.89,2025-10-01,2026-02-01T02:58:00
+P00449,Détecteur ECL-954,Éclairage,Détecteur,128.42,2025-10-01,2026-02-01T02:28:00
+P00006,Bloc secours ECL-1420,Éclairage,Bloc secours,78.05,2025-12-30,2026-02-01T02:06:00
+P00129,Tableau DIS-5338,Distribution électrique,Tableau,109.83,2025-10-01,2026-02-01T02:51:00
+P00341,Tableau DIS-4863,Distribution électrique,Tableau,106.02,2025-10-01,2026-02-01T02:40:00
+P00048,Caméra SEC-9604,Sécurité,Caméra,134.43,2025-10-01,2026-02-01T02:44:00
+P00201,Disjoncteur DIS-9762,Distribution électrique,Disjoncteur,48.98,2025-10-01,2026-02-01T02:20:00
+P00309,Caméra SEC-7310,Sécurité,Caméra,39.25,2025-10-01,2026-02-01T02:39:00
+P00092,Contrôle d'accès SEC-3571,Sécurité,Contrôle d'accès,32.69,2025-10-01,2026-02-01T02:42:00
+P00499,Détecteur ECL-3090,Éclairage,Détecteur,50.29,2025-12-02,2026-02-01T02:23:00
+P00204,Goulotte CAB-2309,Sécurité,Alarme,58.36,2025-11-08,2026-02-01T02:58:00
+P00277,Tableau DIS-5837,Distribution électrique,Tableau,22.95,2025-10-01,2026-02-01T02:42:00
+P00136,Tableau DIS-5758,Distribution électrique,Tableau,225.46,2025-10-01,2026-02-01T02:13:00
+P00358,Interrupteur différentiel DIS-1993,Distribution électrique,Interrupteur différentiel,30.59,2026-01-28,2026-02-01T02:14:00
+P00185,Caméra SEC-8506,Sécurité,Caméra,303.75,2025-10-01,2026-02-01T02:04:00
+P00147,Câble CAB-611,Câblage,Câble,112.75,2025-10-01,2026-02-01T02:30:00
+P00325,Prise connectée DOM-1195,Domotique,Prise connectée,39.57,2025-10-01,2026-02-01T02:43:00
+P00494,Luminaire LED ECL-1811,Éclairage,Luminaire LED,87.34,2025-10-01,2026-02-01T02:22:00
+P00008,Disjoncteur DIS-4843,Distribution électrique,Disjoncteur,"83,34",2025-10-01,2026-02-01T02:28:00
+P00120,Chemin de câbles CAB-2557,Câblage,Chemin de câbles,86.84,2025-10-01,2026-02-01T02:42:00
+P00378,Passerelle DOM-4592,Domotique,Passerelle,74.40,2025-10-01,2026-02-01T02:54:00
+P00045,Passerelle DOM-522,Domotique,Passerelle,31.37,2025-10-01,2026-02-01T02:15:00
+P00246,Variateur AUT-8508,Automatisme,Variateur,205.65,2025-10-01,2026-02-01T02:28:00
+P00256,Interrupteur différentiel DIS-4231,Distribution électrique,Interrupteur différentiel,18.02,2025-10-01,2026-02-01T02:41:00
+P00184,Interphone SEC-347,Sécurité,Interphone,9.55,2026-01-16,2026-02-01T02:40:00
+P00138,Interphone SEC-1881,Sécurité,Interphone,206.95,2026-01-15,2026-02-01T02:26:00
+P00160,Thermostat DOM-1674,Domotique,Thermostat,39.30,2025-10-01,2026-02-01T02:45:00
+P00190,Capteur AUT-3712,AUTOMATISME,Capteur,34.12,2025-10-01,2026-02-01T02:05:00
+P00315,Interphone SEC-1645,Sécurité,Interphone,11.97,2025-12-01,2026-02-01T02:13:00
+P00182,Prise connectée DOM-8207,Domotique,Prise connectée,122.33,2025-10-01,2026-02-01T02:40:00
+P00303,Passerelle DOM-1173,Automatisme,Variateur,30.09,2026-01-18,2026-02-01T02:50:00
+P00430,Chemin de câbles CAB-8842,Câblage,Chemin de câbles,214.46,2025-10-01,2026-02-01T02:00:00
+P00271,Bloc secours ECL-9639,Éclairage,Bloc secours,80.82,2025-10-01,2026-02-01T02:02:00
+P00046,Détecteur ECL-4433,Éclairage,Détecteur,202.78,2025-10-01,2026-02-01T02:43:00
+P00132,Automate AUT-6204,Automatisme,Automate,24.21,2025-10-01,2026-02-01T02:19:00
+P00168,Thermostat DOM-9451,domotique,Thermostat,82.62,2025-10-01,2026-02-01T02:19:00
+P00066,Câble CAB-2089,Câblage,Câble,41.71,2025-10-01,2026-02-01T02:35:00
+P00100,Disjoncteur DIS-5012,Distribution électrique,Disjoncteur,27.34,2025-10-01,2026-02-01T02:56:00
+P00338,Bloc secours ECL-3513,Éclairage,Bloc secours,40.93,2025-10-01,2026-02-01T02:29:00
+P00044,Goulotte CAB-1483,Câblage,Goulotte,227.28,2025-10-01,2026-02-01T02:55:00
+P00114,Chemin de câbles CAB-7247,Câblage,Chemin de câbles,138.38,2025-10-01,2026-02-01T02:47:00
+P00063,Tableau DIS-8104,Distribution électrique,Tableau,60.91,2025-12-06,2026-02-01T02:19:00
+P00389,Relais AUT-8789,Automatisme,Relais,49.14,2025-10-01,2026-02-01T02:38:00
+P00264,Automate AUT-5073,Automatisme,Automate,117.29,2025-10-01,2026-02-01T02:29:00
+P00134,Interrupteur différentiel DIS-3590,Distribution électrique,Interrupteur différentiel,26.56,2025-10-01,2026-02-01T02:25:00
+P00313,Volet DOM-8313,Domotique,Volet,84.10,2025-10-01,2026-02-01T02:09:00
+P00273,Caméra SEC-1434,Sécurité,Caméra,92.81,2025-10-01,2026-02-01T02:33:00
+P00479,Contacteur DIS-4643,Distribution électrique,Contacteur,66.11,2025-10-01,2026-02-01T02:25:00
+P00132,Automate AUT-6204,Automatisme,Automate,25.35,2026-01-14,2026-02-01T02:52:00
+P00298,Goulotte CAB-1811,Câblage,Goulotte,38.96,2025-10-01,2026-02-01T02:33:00
+P00303,Passerelle DOM-1173,DOMOTIQUE,Passerelle,29.16,2025-10-01,2026-02-01T02:12:00
+P00174,Contacteur DIS-6531,Distribution électrique,Contacteur,75.37,2025-10-01,2026-02-01T02:48:00
+P00236,Thermostat DOM-3009,Domotique,Thermostat,19.48,2025-11-07,2026-02-01T02:22:00
+P00403,Goulotte CAB-7387,Câblage,Goulotte,29.06,2025-10-01,2026-02-01T02:56:00
+P00065,Connecteur CAB-5622,Câblage,Connecteur,211.21,2025-10-01,2026-02-01T02:02:00
+P00240,Thermostat DOM-3671,Domotique,Thermostat,586.91,2025-10-01,2026-02-01T02:49:00
+P00264,Automate AUT-5073,Automatisme,Automate,117.29,2025-10-01,2026-02-01T02:29:00
+P00173,Variateur AUT-2502,automatisme,Variateur,94.67,2025-10-01,2026-02-01T02:48:00
+P00217,Luminaire LED ECL-3656,Éclairage,Luminaire LED,12.90,2026-01-31,2026-02-01T02:25:00
+P00115,Contrôle d'accès SEC-6149,Sécurité,Contrôle d'accès,89.37,2025-12-11,2026-02-01T02:12:00
+P00214,Bloc secours ECL-2513,Éclairage,Bloc secours,60.24,2025-10-01,2026-02-01T02:01:00
