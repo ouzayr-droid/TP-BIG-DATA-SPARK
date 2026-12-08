@@ -4,5 +4,7 @@
   "delivery": "J1",
   "landing_dir_capteurs": "/tmp/landing/capteurs",
   "output_dir": "/opt/project/output",
+  "bronze_raw_dir": "hdfs://namenode:8020/data/bronze",
+  "bronze_parquet_dir": "hdfs://namenode:8020/data/bronze_parquet",
   "shuffle_partitions": 8
 }

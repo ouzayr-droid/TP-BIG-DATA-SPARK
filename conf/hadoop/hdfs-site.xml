@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<configuration>
+
+    <property>
+        <name>dfs.replication</name>
+        <value>3</value>
+        <description>Nombre de copies de chaque bloc HDFS</description>
+    </property>
+
+    <property>
+        <name>dfs.namenode.name.dir</name>
+        <value>file:///hadoop/dfs/name</value>
+        <description>Répertoire des métadonnées du NameNode</description>
+    </property>
+
+    <property>
+        <name>dfs.datanode.data.dir</name>
+        <value>file:///hadoop/dfs/data</value>
+        <description>Répertoire de stockage des blocs sur les DataNodes</description>
+    </property>
+
+</configuration>
