@@ -1,0 +1,73 @@
+# Configuration commune à tous les environnements : aucun chemin ni réglage n'est écrit en dur dans le code.
+# Ce qui change entre la machine locale et le cluster (stockage, master Spark, journaux) est dans
+# config/local.yaml et config/cluster.yaml ; l'environnement se choisit avec PIPELINE_ENV (cluster par défaut).
+# Voir src/common/config.py et docs/LOT8_INDUSTRIALISATION.md.
+
+fuseau: Europe/Paris                # heure de référence des données (kit), de Spark et des journaux
+
+# Zones du lac, relatives au stockage de l'environnement (hdfs://namenode:8020 ou un dossier local)
+chemins:
+  raw: /raw
+  bronze: /bronze
+  silver: /silver
+  gold: /gold
+  rejets: /rejects
+  audit: /audit/executions   # table d'audit : une ligne par étape de chaque exécution (bronze, silver, gold, streaming)
+  landing: /landing         # depot des fichiers capteurs par stream_replay.py
+  checkpoints: /checkpoints
+  exemples: /tmp/exemples   # sorties du script exemple (src/exemple.py), sans effet sur le pipeline
+
+# Periode de commandes attendue dans chaque livraison (debut inclus, fin exclue)
+livraisons:
+  J1: {debut: "2026-01-01", fin: "2026-02-01"}
+  J2: {debut: "2026-02-01", fin: "2026-03-01"}
+  J3: {debut: "2026-03-01", fin: "2026-04-01"}
+
+gold:
+  calendrier: {debut: "2025-10-01", fin: "2026-12-31"}   # bornes de dim_date
+  top_n: 5
+  fenetre_moyenne_mobile: 7          # jours
+  incident:
+    k_sigma: 3                       # z-score minimal (taux 5xx ET temps de réponse)
+    min_erreurs_5xx: 5               # garde-fou contre les heures creuses
+
+streaming:
+  # Retard max mesure sur J1 entre event_time et l'arrivee du fichier : 300 s.
+  # 6 minutes = ce retard + 1 minute de marge. Au-dela, l'evenement est ignore.
+  watermark: 6 minutes
+  fenetre: 1 minute
+  declencheur: 10 seconds
+  seuils: {temperature: 85, vibration: 12, pression: 8}   # °C, mm/s, bar
+
+mapreduce:
+  sortie: /gold/lot6
+
+
+# Lot 7 : benchmark de performance (voir docs/LOT7_PERFORMANCE.md)
+performance:
+  racine: /tmp/bench7                 # jeux de mesure ; le vrai /raw, /bronze, /silver, /gold n'est pas touche
+  resultats: docs/lot7                # mesures (JSON), tableau de benchmark et plans explain, versionnes
+  repetitions: 3                      # chaque scenario est mesure 3 fois, on garde la mediane
+  graine: 7                           # meme graine = meme jeu a chaque generation
+
+  # Jeu synthetique : memes colonnes que silver/commandes.
+  lignes: 20000000                    # le sujet annonce 10 a 50 M de commandes ; a 4 M (une livraison) l'effet du skew est noye dans les frais fixes
+  partitions_generation: 16           # fichiers Parquet du jeu non partitionne
+  fichiers_csv: 600                   # une livraison brute arrive en parts de ~3 Mo (120 parts pour 4 M de lignes, kit et lot 6)
+  mois: 12                            # historique couvert (2026-01 a 2026-12)
+  produits: 600
+  produit_chaud: {id: P00042, part: 0.30}   # part des commandes portant sur le produit tres frequent
+  zipf: 2.0                           # forme de la queue : plus c'est haut, plus quelques produits dominent
+
+  # L'indicateur mesure : top N produits par pays, prix catalogue applicable a la date de commande.
+  # Trimestre = 3 mois sur 12 : le partitionnement par mois n'en lit que le quart.
+  periode: {debut: "2026-01-01", fin: "2026-04-01"}
+  top_n: 5
+
+  # Skew : une cle est « chaude » quand elle depasse 10 fois la mediane des cles.
+  seuil_cle_chaude: 10
+  salage: {plafond: 64}               # une cle chaude est repartie sur autant de sous-cles qu'une partition mediane en pese (64 au plus)
+  aqe_skew: {seuil_octets: 8MB, taille_cible: 4MB}   # AQE decoupe une partition si elle depasse 5 x la mediane ET ce seuil
+
+  # Version optimisee : ce que les mesures ont retenu (voir le parcours cumule du benchmark)
+  optimise: {compression: zstd, shuffle_partitions: 16, aqe: true}
