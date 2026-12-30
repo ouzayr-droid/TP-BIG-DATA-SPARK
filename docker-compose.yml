@@ -1,169 +1,136 @@
 services:
+  # ---------- HDFS ----------
   namenode:
-    image: apache/hadoop:3.5.0
+    build: .
+    image: globaltech/hadoop:1.0
     container_name: namenode
     hostname: namenode
+    command: ["namenode"]
     ports:
-      - "9870:9870"
-      - "9000:9000"
+      - "9870:9870"   # interface web HDFS
     volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - ./conf/hadoop/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
-      - ./conf/hadoop/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
-      - namenode_data:/hadoop/dfs/name
-    environment:
-      ENSURE_NAMENODE_DIR: /hadoop/dfs/name
-    command: ["hdfs", "namenode"]
-    restart: unless-stopped
-  
+      - namenode:/hadoop/dfs/name
+    networks:
+      hadoop: {ipv4_address: 172.28.0.10}
+    mem_limit: 1g
+
   datanode1:
-    image: apache/hadoop:3.5.0
+    image: globaltech/hadoop:1.0
     container_name: datanode1
     hostname: datanode1
-    depends_on:
-      - namenode
-    volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - datanode1_data:/hadoop/dfs/data
-    command: ["hdfs", "datanode"]
+    command: ["datanode"]
+    # Lot 8 (fiche d'incident DataNode) : un DataNode qui plante redémarre seul ; un arrêt volontaire (docker stop) est respecté
     restart: unless-stopped
+    volumes:
+      - datanode1:/hadoop/dfs/data
+    depends_on: [namenode]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.11}
+    mem_limit: 640m
 
   datanode2:
-    image: apache/hadoop:3.5.0
+    image: globaltech/hadoop:1.0
     container_name: datanode2
     hostname: datanode2
-    depends_on:
-      - namenode
-    volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - datanode2_data:/hadoop/dfs/data
-    command: ["hdfs", "datanode"]
+    command: ["datanode"]
     restart: unless-stopped
+    volumes:
+      - datanode2:/hadoop/dfs/data
+    depends_on: [namenode]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.12}
+    mem_limit: 640m
 
   datanode3:
-    image: apache/hadoop:3.5.0
+    image: globaltech/hadoop:1.0
     container_name: datanode3
     hostname: datanode3
-    depends_on:
-      - namenode
-    volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - datanode3_data:/hadoop/dfs/data
-    command: ["hdfs", "datanode"]
+    command: ["datanode"]
     restart: unless-stopped
+    volumes:
+      - datanode3:/hadoop/dfs/data
+    depends_on: [namenode]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.13}
+    mem_limit: 640m
 
+  # ---------- YARN ----------
   resourcemanager:
-    image: apache/hadoop:3.5.0
+    image: globaltech/hadoop:1.0
     container_name: resourcemanager
     hostname: resourcemanager
-    depends_on:
-      - namenode
+    command: ["resourcemanager"]
     ports:
-      - "8088:8088"
-    volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - ./conf/hadoop/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
-      - ./conf/hadoop/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
-    command: ["yarn", "resourcemanager"]
-    restart: unless-stopped
+      - "8088:8088"   # interface web YARN
+    depends_on: [namenode]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.20}
+    mem_limit: 1g
 
   nodemanager1:
-    image: apache/hadoop:3.5.0
+    image: globaltech/hadoop:1.0
     container_name: nodemanager1
     hostname: nodemanager1
-    depends_on:
-      - resourcemanager
-    volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - ./conf/hadoop/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
-      - ./conf/hadoop/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
-    command: ["yarn", "nodemanager"]
-    restart: unless-stopped
+    command: ["nodemanager"]
+    depends_on: [resourcemanager]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.21}
+    mem_limit: 3g
 
   nodemanager2:
-    image: apache/hadoop:3.5.0
+    image: globaltech/hadoop:1.0
     container_name: nodemanager2
     hostname: nodemanager2
-    depends_on:
-      - resourcemanager
-    volumes:
-      - ./conf/hadoop/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
-      - ./conf/hadoop/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
-      - ./conf/hadoop/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
-      - ./conf/hadoop/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
-    command: ["yarn", "nodemanager"]
-    restart: unless-stopped
+    command: ["nodemanager"]
+    depends_on: [resourcemanager]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.22}
+    mem_limit: 3g
 
-  spark-master:
-    image: bitnami/spark:3.5
+  # ---------- SPARK ----------
+  historyserver:
+    image: globaltech/hadoop:1.0
+    container_name: historyserver
+    hostname: historyserver
+    command: ["historyserver"]
     environment:
-      - SPARK_MODE=master
+      SPARK_DAEMON_MEMORY: "384m"
     ports:
-      - "8080:8080"
-      - "7077:7077"
-    volumes:
-      - ./data:/opt/project/data
-      - ./src:/opt/project/src
-      - ./conf:/opt/project/conf
-  spark-worker:
-    image: bitnami/spark:3.5
-    depends_on: [spark-master]
-    environment:
-      - SPARK_MODE=worker
-      - SPARK_MASTER_URL=spark://spark-master:7077
-    volumes:
-      - ./data:/opt/project/data
-      - ./src:/opt/project/src
-      - ./conf:/opt/project/conf
+      - "18080:18080" # interface web de l'historique Spark
+    depends_on: [namenode, datanode1, datanode2, datanode3]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.30}
+    mem_limit: 640m
 
-  spark-client:
-    image: apache/spark:4.3.0-python3
-    container_name: spark-client
-    hostname: spark-client
-    depends_on:
-      - resourcemanager
-      - namenode
-    environment:
-      HADOOP_CONF_DIR: /opt/hadoop-conf
-      YARN_CONF_DIR: /opt/hadoop-conf
-    volumes:
-      - ./conf/hadoop:/opt/hadoop-conf:ro
-      - ./conf/spark/spark-defaults.conf:/opt/spark/conf/spark-defaults.conf:ro
-      - ./data:/opt/project/data
-      - ./src:/opt/project/src
-      - ./tests:/opt/project/tests
-      - ./conf:/opt/project/conf:ro
-    command: ["sleep", "infinity"]
-    restart: unless-stopped
-
-  spark-history-server:
-    image: apache/spark:4.3.0-python3
-    container_name: spark-history-server
-    hostname: spark-history-server
-    depends_on:
-      - namenode
-    environment:
-      HADOOP_CONF_DIR: /opt/hadoop-conf
-      SPARK_HISTORY_OPTS: "-Dspark.history.fs.logDirectory=hdfs:///spark-history"
+  client:
+    image: globaltech/hadoop:1.0
+    container_name: client
+    hostname: client
+    command: ["client"]
+    working_dir: /workspace
     ports:
-      - "18080:18080"
+      - "4040:4040"   # interface web d'un job Spark en cours
     volumes:
-      - ./conf/hadoop:/opt/hadoop-conf:ro
-      - ./conf/spark/spark-defaults.conf:/opt/spark/conf/spark-defaults.conf:ro
-    command:
-      - /opt/spark/bin/spark-class
-      - org.apache.spark.deploy.history.HistoryServer
-    restart: unless-stopped
-      
+      - ..:/workspace # le dossier ~/projet-bigdata est visible dans /workspace
+    depends_on: [namenode, resourcemanager]
+    networks:
+      hadoop: {ipv4_address: 172.28.0.40}
+    mem_limit: 1536m
 
 volumes:
-  namenode_data:
-  datanode1_data:
-  datanode2_data:
-  datanode3_data:
+  namenode:
+  datanode1:
+  datanode2:
+  datanode3:
+
+networks:
+  hadoop:
+    name: hadoop
+    # Lot 8 (docs/lot8/FICHE_INCIDENT_DATANODE.md) : sous-réseau fixe et une adresse fixe par conteneur.
+    # Sans cela, Docker attribue les adresses dans l'ordre de démarrage : relancer deux DataNodes dans
+    # un autre ordre échange leurs IP, et le NameNode, qui repère aussi les DataNodes par leur IP,
+    # mélange leurs copies de blocs. Si ce sous-réseau est déjà pris sur la machine (erreur
+    # « Pool overlaps »), en choisir un autre libre et adapter les ipv4_address ci-dessus.
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
